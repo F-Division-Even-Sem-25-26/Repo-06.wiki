@@ -50,7 +50,6 @@ A **12V DC Adapter** was selected to supply power to the motors and control circ
 | DC Gear Motor 1 | 12 V | 0.8 A |
 | DC Gear Motor 2 | 12 V | 0.8 A |
 | ESP32 | 5 V | 0.2 A |
-| LCD & Sensors | 5 V | 0.2 A |
 | **Total** | - | **2.0 A** |
 
 Required Power:
